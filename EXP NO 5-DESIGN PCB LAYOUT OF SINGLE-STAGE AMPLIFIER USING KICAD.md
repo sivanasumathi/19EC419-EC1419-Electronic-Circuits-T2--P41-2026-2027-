@@ -9,7 +9,10 @@
 
 
 ## Kicad circuit diagram
+<img width="3176" height="2360" alt="image" src="https://github.com/user-attachments/assets/f7dadfa7-ad09-4bbb-aa65-e5ab6c9c6863" />
 
 ## output waveform
+<img width="3544" height="1204" alt="image" src="https://github.com/user-attachments/assets/119811ab-22e4-468b-a1e1-54f171c4346a" />
 
 ## result
+<img width="3244" height="2524" alt="image" src="https://github.com/user-attachments/assets/34c05f0f-9362-4171-9b9c-84bf3c942f9f" />
