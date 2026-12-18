@@ -6,8 +6,11 @@
 <img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
 
 
-## tabulation
+## circuit diagram
+<img width="4080" height="1672" alt="image" src="https://github.com/user-attachments/assets/a97f9b6b-26b8-4c80-9281-4a3afdca4717" />
 
-## attach graph sheet
+## output wareform
+<img width="4080" height="1672" alt="image" src="https://github.com/user-attachments/assets/e5311825-35ea-4d1d-8931-3d4491f604e1" />
 
 ## result
+<img width="4080" height="1672" alt="image" src="https://github.com/user-attachments/assets/45496d4e-f931-44a7-b7d2-877744f674f6" />
