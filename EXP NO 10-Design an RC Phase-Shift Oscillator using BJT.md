@@ -8,10 +8,14 @@
 <img width="540" height="138" alt="image" src="https://github.com/user-attachments/assets/37828781-c043-496d-9cbf-caafe7d24c44" />
 
 
-## tabulation
+## circuit diagram
+<img width="3600" height="1924" alt="image" src="https://github.com/user-attachments/assets/78699c84-8c4a-4b75-8ff5-daea2995d45d" />
 
-## output graph sheet
+## output wavefrom
+<img width="3976" height="1780" alt="image" src="https://github.com/user-attachments/assets/72233ba6-cffe-462f-bf18-b48b027d4f4f" />
 
 ## calculation
+<img width="3424" height="2628" alt="image" src="https://github.com/user-attachments/assets/1510bdef-3898-4aed-baa2-20910e24e0a4" />
 
 ## result
+<img width="3724" height="1452" alt="image" src="https://github.com/user-attachments/assets/d7118c85-b05b-4e97-8013-2ce0e2027d0a" />
