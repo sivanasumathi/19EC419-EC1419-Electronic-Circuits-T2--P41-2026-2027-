@@ -27,7 +27,7 @@
 <img width="2508" height="2148" alt="image" src="https://github.com/user-attachments/assets/edbf75b7-e967-4498-a6ed-d90ee906156e" />
 
 ## calculation
-<img width="3864" height="1480" alt="image" src="https://github.com/user-attachments/assets/3f99d1ab-68d2-4720-a250-a343de2552e0" />
+<img width="3208" height="2044" alt="image" src="https://github.com/user-attachments/assets/a56bd43f-a657-4d66-8bd9-5a83c9404950" />
 
 ## result
-<img width="3208" height="2044" alt="image" src="https://github.com/user-attachments/assets/a56bd43f-a657-4d66-8bd9-5a83c9404950" />
+<img width="3864" height="1480" alt="image" src="https://github.com/user-attachments/assets/3f99d1ab-68d2-4720-a250-a343de2552e0" />
