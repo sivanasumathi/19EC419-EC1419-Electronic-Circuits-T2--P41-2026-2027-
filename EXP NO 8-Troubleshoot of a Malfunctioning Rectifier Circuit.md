@@ -7,10 +7,10 @@
 
 
 ## circuit diagram
-<img width="4080" height="2252" alt="image" src="https://github.com/user-attachments/assets/4cb9e8ef-888b-4646-9dc7-77f882e98a8d" />
+<img width="3744" height="2052" alt="image" src="https://github.com/user-attachments/assets/766374c9-4c34-4049-963d-d11d97a1bcdb" />
 
 ## output wareform
-<img width="3744" height="2052" alt="image" src="https://github.com/user-attachments/assets/766374c9-4c34-4049-963d-d11d97a1bcdb" />
+<img width="4080" height="2252" alt="image" src="https://github.com/user-attachments/assets/4cb9e8ef-888b-4646-9dc7-77f882e98a8d" />
 
 ## result
 <img width="4080" height="1672" alt="image" src="https://github.com/user-attachments/assets/45496d4e-f931-44a7-b7d2-877744f674f6" />
